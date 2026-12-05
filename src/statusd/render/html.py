@@ -30,6 +30,7 @@ from statusd.models import (
 )
 from statusd.panel import SECTION_LABEL, SECTIONS, Track, tracks
 from statusd.rag import RULES
+
 from .presentation import enhance_report
 
 CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:"
