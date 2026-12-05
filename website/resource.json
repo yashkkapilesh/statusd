@@ -1,0 +1,17 @@
+{
+  "id": "statusd",
+  "title": "Statusd",
+  "category": "stakeholder-communication",
+  "summary": "One status update. Three useful perspectives.",
+  "useCase": "Compare this week\u2019s Linear, Jira, GitHub and Slack exports with the previous snapshot to explain progress, blockers, slips and source disagreements.",
+  "output": "Reasoned red/amber/green signals, executive/engineering/sales-CS updates, HTML/Markdown/JSON, SVG and badge.",
+  "platform": "Python CLI",
+  "type": "tool",
+  "rank": -67,
+  "helpers": [],
+  "image": "assets/tools/statusd-900.webp",
+  "imageAlt": "Conceptual editorial cover for Statusd.",
+  "repository": "https://github.com/yashkkapilesh/statusd",
+  "download": "downloads/tools/statusd-source.zip",
+  "page": "resources/statusd.html"
+}
