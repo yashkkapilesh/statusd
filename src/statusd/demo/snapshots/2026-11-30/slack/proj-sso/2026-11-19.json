@@ -1,0 +1,11 @@
+[
+  {
+    "type": "message",
+    "user": "U02",
+    "text": "Quick note: SSO is at risk if Okta takes more than two weeks to review the app.",
+    "ts": "1795079400.000",
+    "user_profile": {
+      "real_name": "Priya"
+    }
+  }
+]

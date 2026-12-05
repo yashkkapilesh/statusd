@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "statusd"
+version = "0.1.0"
+description = "Cross-tool status diffs: compare this week's Linear, Jira, GitHub and Slack exports with last week's and get one update in three registers (exec, engineering, sales/CS) with a red/amber/green flag."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "yashkkapilesh" }]
+keywords = ["status-update", "product-management", "tpm", "linear", "jira", "github", "slack", "rag-status", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+  "Topic :: Office/Business :: Scheduling",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/yashkkapilesh/statusd"
+Issues = "https://github.com/yashkkapilesh/statusd/issues"
+Changelog = "https://github.com/yashkkapilesh/statusd/blob/main/CHANGELOG.md"
+
+[project.scripts]
+statusd = "statusd.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/statusd"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF"]
+ignore = ["S101", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "E501"]
+"src/statusd/textfit.py" = ["E501"]
+"src/statusd/render/html.py" = ["E501"]
+"src/statusd/render/svg.py" = ["E501"]
+"src/statusd/panel.py" = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["statusd"]

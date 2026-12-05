@@ -1,0 +1,6 @@
+{
+  "name": "statusd",
+  "description": "Cross-tool status diffs for PMs and TPMs. Compares this week's Linear, Jira, GitHub and Slack exports with last week's, finds what shipped, started, got blocked or slipped, and writes one update for three audiences (exec, engineering, sales/CS) with a red/amber/green signal and a reason for every point. Local, deterministic.",
+  "topics": ["product-management", "status-report", "tpm", "linear", "jira", "github", "slack", "rag-status", "weekly-update", "agent-skills", "cli", "python"],
+  "homepage": ""
+}

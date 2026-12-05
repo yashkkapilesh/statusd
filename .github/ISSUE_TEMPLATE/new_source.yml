@@ -1,0 +1,28 @@
+name: New source or rule
+description: An export format statusd does not read, a status word it maps wrongly, or a risk phrase it misses
+labels: [sources]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change?
+      options:
+        - New source (export format)
+        - Status word mapped to the wrong state
+        - Risk phrase missing or misfiring
+        - Rubric rule (red/amber/green)
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example (anonymised)
+      description: A header row and one or two rows, a status word, or a Slack sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What statusd should do
+    validations:
+      required: true

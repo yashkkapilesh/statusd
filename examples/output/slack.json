@@ -1,0 +1,28 @@
+{
+  "text": "Red: Enterprise SSO is red; 9 items shipped this week",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "Red: Enterprise SSO is red; 9 items shipped this week"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "Red: 9 shipped, 5 started, 1 newly blocked and 2 slipped across 5 workstreams.\nShipped: SCIM user provisioning (Enterprise SSO) and Scheduled CSV exports (Bulk export), plus 7 more.\nRisk: Enterprise SSO is red: PLAT-204 is newly blocked and the 15 Dec target is at risk (forecast 18 Jan). Ask: help unblock PLAT-204."
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "statusd, 23 Nov to 30 Nov 2026. Same exports in, same update out."
+        }
+      ]
+    }
+  ]
+}

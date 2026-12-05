@@ -1,0 +1,11 @@
+[
+  {
+    "type": "message",
+    "user": "U07",
+    "text": "Finance raised a concern: the Stripe migration needs legal review of the new terms before we switch existing customers. Could delay BILL-91 by two weeks.",
+    "ts": "1795707900.000",
+    "user_profile": {
+      "real_name": "Arjun"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "type": "message",
+    "user": "U02",
+    "text": "Good news, PLAT-201 SCIM is not blocked anymore and shipped to the Acme sandbox.",
+    "ts": "1795687500.000",
+    "user_profile": {
+      "real_name": "Priya"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+ID,Team,Title,Description,Status,Estimate,Priority,Project,Creator,Assignee,Labels,Cycle Name,Created,Updated,Started,Completed,Canceled,Due Date
+ENG-142,Core,Scheduled CSV exports,"Admins pick a schedule (daily, weekly) and a destination email.",In Review,5,High,Bulk export,pm.fernway,maya.r,Feature,Cycle 24,2026-10-28T10:12:00.000Z,2026-11-21T16:12:00.000Z,2026-11-21T10:12:00.000Z,,,
+ENG-145,Core,Export audit log for admins,CSV of every admin action for SOC 2 evidence requests.,In Progress,3,Medium,Bulk export,pm.fernway,li.chen,"Feature, Enterprise",Cycle 24,2026-11-02T10:12:00.000Z,2026-11-20T16:12:00.000Z,2026-11-20T10:12:00.000Z,,,
+ENG-147,Core,Export bookings to Google Sheets,Live sync of the bookings table into a sheet.,Todo,8,Medium,Bulk export,pm.fernway,maya.r,"Feature, Integration",Cycle 24,2026-11-05T10:12:00.000Z,2026-11-12T16:12:00.000Z,,,,
+ENG-149,Core,Large exports time out above 50k rows,Reported by three enterprise workspaces; stream rows instead of building the file in memory.,In Progress,3,Urgent,Bulk export,pm.fernway,sam.o,Bug,Cycle 24,2026-11-09T10:12:00.000Z,2026-11-22T16:12:00.000Z,2026-11-22T10:12:00.000Z,,,
+ENG-150,Core,Move export jobs to the new job queue,,In Progress,3,Low,Bulk export,pm.fernway,sam.o,Tech debt,Cycle 24,2026-11-10T10:12:00.000Z,2026-11-18T16:12:00.000Z,2026-11-18T10:12:00.000Z,,,
+ENG-151,Core,Filter exports by date range,,In Progress,2,Medium,Bulk export,pm.fernway,li.chen,Feature,Cycle 24,2026-11-11T10:12:00.000Z,2026-11-21T16:12:00.000Z,2026-11-21T10:12:00.000Z,,,
+ENG-153,Core,Email admins when a large export is ready,,Todo,2,Low,Bulk export,pm.fernway,,Feature,Cycle 24,2026-11-12T10:12:00.000Z,2026-11-12T16:12:00.000Z,,,,
+BILL-88,Billing,Metering service for API calls,Counts billable API calls per workspace per hour.,In Progress,8,High,Usage-based billing,pm.fernway,arjun.k,Infra,Cycle 24,2026-10-20T10:12:00.000Z,2026-11-21T16:12:00.000Z,2026-11-21T10:12:00.000Z,,,
+BILL-90,Billing,Usage dashboard for workspace admins,,Todo,5,Medium,Usage-based billing,pm.fernway,nora.p,Feature,Cycle 24,2026-10-30T10:12:00.000Z,2026-11-14T16:12:00.000Z,,,,
+BILL-91,Billing,Migrate plans to Stripe metered prices,Legal is reviewing the new terms for existing customers.,In Progress,5,High,Usage-based billing,pm.fernway,arjun.k,Infra,Cycle 24,2026-11-01T10:12:00.000Z,2026-11-20T16:12:00.000Z,2026-11-20T10:12:00.000Z,,,2026-12-04
+BILL-93,Billing,Invoice preview with usage line items,,Todo,3,Medium,Usage-based billing,pm.fernway,nora.p,Feature,Cycle 24,2026-11-03T10:12:00.000Z,2026-11-10T16:12:00.000Z,,,,2026-11-27
+BILL-95,Billing,Alert admins at 80% of their plan's usage,,Backlog,2,Low,Usage-based billing,pm.fernway,,Feature,Cycle 24,2026-11-06T10:12:00.000Z,2026-11-06T16:12:00.000Z,,,,
+GRO-61,Growth,Checklist step: connect your calendar,,In Review,2,Medium,Onboarding checklist,pm.fernway,ivy.t,Feature,Cycle 24,2026-11-04T10:12:00.000Z,2026-11-21T16:12:00.000Z,2026-11-21T10:12:00.000Z,,,
+GRO-62,Growth,Checklist step: invite teammates,,In Progress,3,Medium,Onboarding checklist,pm.fernway,ivy.t,Feature,Cycle 24,2026-11-04T10:12:00.000Z,2026-11-20T16:12:00.000Z,2026-11-20T10:12:00.000Z,,,
+GRO-64,Growth,Confetti when the checklist is complete,,Todo,1,Low,Onboarding checklist,pm.fernway,,Feature,Cycle 24,2026-11-05T10:12:00.000Z,2026-11-05T16:12:00.000Z,,,,
+GRO-65,Growth,Track checklist funnel events,,Todo,2,Medium,Onboarding checklist,pm.fernway,ben.w,Internal,Cycle 24,2026-11-08T10:12:00.000Z,2026-11-08T16:12:00.000Z,,,,

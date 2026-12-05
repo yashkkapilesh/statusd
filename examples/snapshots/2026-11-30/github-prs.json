@@ -1,0 +1,140 @@
+[
+  {
+    "number": 219,
+    "title": "feat: local SQLite cache for calendar views",
+    "state": "OPEN",
+    "isDraft": true,
+    "mergedAt": null,
+    "labels": [
+      {
+        "name": "feature"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "ren.d"
+      }
+    ],
+    "milestone": {
+      "title": "Offline mode",
+      "dueOn": "2026-12-22T08:00:00Z"
+    },
+    "updatedAt": "2026-11-18T15:40:00Z",
+    "url": "https://github.com/fernway/mobile/pull/219",
+    "body": "",
+    "headRefName": ""
+  },
+  {
+    "number": 224,
+    "title": "Resolve conflicts when two devices edit one booking",
+    "state": "MERGED",
+    "isDraft": false,
+    "mergedAt": "2026-11-25T15:40:00Z",
+    "labels": [
+      {
+        "name": "feature"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "ren.d"
+      }
+    ],
+    "milestone": {
+      "title": "Offline mode",
+      "dueOn": "2026-12-22T08:00:00Z"
+    },
+    "updatedAt": "2026-11-25T15:40:00Z",
+    "url": "https://github.com/fernway/mobile/pull/224",
+    "body": "",
+    "headRefName": ""
+  },
+  {
+    "number": 481,
+    "title": "feat: scheduled CSV exports (ENG-142)",
+    "state": "MERGED",
+    "isDraft": false,
+    "mergedAt": "2026-11-26T15:40:00Z",
+    "labels": [
+      {
+        "name": "feature"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "maya.r"
+      }
+    ],
+    "milestone": null,
+    "updatedAt": "2026-11-26T15:40:00Z",
+    "url": "https://github.com/fernway/web/pull/481",
+    "body": "",
+    "headRefName": "maya/eng-142-scheduled-exports"
+  },
+  {
+    "number": 486,
+    "title": "Admin audit log export",
+    "state": "MERGED",
+    "isDraft": false,
+    "mergedAt": "2026-11-27T15:40:00Z",
+    "labels": [
+      {
+        "name": "feature"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "li.chen"
+      }
+    ],
+    "milestone": null,
+    "updatedAt": "2026-11-27T15:40:00Z",
+    "url": "https://github.com/fernway/web/pull/486",
+    "body": "",
+    "headRefName": "li/eng-145-audit-export"
+  },
+  {
+    "number": 490,
+    "title": "ENG-151 date range filter for exports",
+    "state": "MERGED",
+    "isDraft": false,
+    "mergedAt": "2026-11-28T15:40:00Z",
+    "labels": [
+      {
+        "name": "feature"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "li.chen"
+      }
+    ],
+    "milestone": null,
+    "updatedAt": "2026-11-28T15:40:00Z",
+    "url": "https://github.com/fernway/web/pull/490",
+    "body": "",
+    "headRefName": "li/eng-151-date-range"
+  },
+  {
+    "number": 492,
+    "title": "BILL-88: metering service for API calls",
+    "state": "OPEN",
+    "isDraft": false,
+    "mergedAt": null,
+    "labels": [
+      {
+        "name": "infra"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "arjun.k"
+      }
+    ],
+    "milestone": null,
+    "updatedAt": "2026-11-27T15:40:00Z",
+    "url": "https://github.com/fernway/web/pull/492",
+    "body": "",
+    "headRefName": "arjun/bill-88-metering"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "$schema_note": "statusd config; every key is optional. See CONTRIBUTING.md.",
+  "workstreams": {
+    "Enterprise SSO": [
+      "sso",
+      "saml",
+      "okta",
+      "scim",
+      "identity"
+    ],
+    "Mobile offline mode": [
+      "offline mode",
+      "offline",
+      "mobile"
+    ],
+    "Bulk export": [
+      "export",
+      "exports"
+    ],
+    "Usage-based billing": [
+      "billing",
+      "stripe",
+      "metering"
+    ],
+    "Onboarding checklist": [
+      "checklist",
+      "onboarding"
+    ]
+  },
+  "channels": {
+    "proj-sso": "Enterprise SSO",
+    "eng-mobile": "Mobile offline mode",
+    "billing-v2": "Usage-based billing"
+  },
+  "targets": {
+    "Enterprise SSO": "2026-12-15",
+    "Bulk export": "2026-12-11",
+    "Usage-based billing": "2027-01-15"
+  }
+}

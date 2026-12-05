@@ -1,0 +1,10 @@
+Summary,Issue key,Issue id,Issue Type,Status,Priority,Assignee,Reporter,Created,Updated,Resolved,Due date,Labels,Labels,Components,Parent summary,Custom field (Flagged),Custom field (Story Points),Description
+Session timeout policy per workspace,PLAT-198,10400,Story,Done,Medium,tomas.v,pm.fernway,12/Oct/26 9:30 AM,13/Nov/26 4:12 PM,13/Nov/26 4:12 PM,,enterprise,,Identity,Enterprise SSO,,3,
+SCIM user provisioning,PLAT-201,10401,Story,Done,High,tomas.v,pm.fernway,14/Oct/26 9:30 AM,26/Nov/26 4:12 PM,26/Nov/26 4:12 PM,27/Nov/26 12:00 AM,enterprise,,Identity,Enterprise SSO,,8,
+SAML login for Okta tenants,PLAT-204,10402,Story,In Progress,High,priya.n,pm.fernway,16/Oct/26 9:30 AM,27/Nov/26 4:12 PM,,16/Dec/26 12:00 AM,enterprise,customer-request,Identity,Enterprise SSO,Impediment,5,Blocked by: Okta integration network app review (submitted 18 Nov).
+SAML login for Microsoft Entra ID,PLAT-207,10403,Story,In Progress,High,priya.n,pm.fernway,16/Oct/26 9:30 AM,26/Nov/26 4:12 PM,,10/Dec/26 12:00 AM,enterprise,,Identity,Enterprise SSO,,5,
+Enforce SSO-only login per workspace,PLAT-209,10404,Story,To Do,Medium,,pm.fernway,20/Oct/26 9:30 AM,10/Nov/26 4:12 PM,,12/Dec/26 12:00 AM,enterprise,,Identity,Enterprise SSO,,3,
+Just-in-time user provisioning,PLAT-211,10405,Story,To Do,Medium,,pm.fernway,22/Oct/26 9:30 AM,10/Nov/26 4:12 PM,,,enterprise,,Identity,Enterprise SSO,,3,
+SSO events in the admin audit log,PLAT-212,10406,Story,To Do,Medium,,pm.fernway,24/Nov/26 9:30 AM,24/Nov/26 4:12 PM,,,enterprise,,Identity,Enterprise SSO,,2,
+SSO setup guide for workspace admins,PLAT-213,10407,Task,To Do,Low,,pm.fernway,25/Nov/26 9:30 AM,25/Nov/26 4:12 PM,,,docs,,Identity,Enterprise SSO,,2,
+Rotate SAML signing certificates automatically,PLAT-215,10408,Task,To Do,Medium,,pm.fernway,26/Nov/26 9:30 AM,26/Nov/26 4:12 PM,,,infra,,Identity,Enterprise SSO,,3,

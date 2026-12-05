@@ -1,0 +1,20 @@
+[
+  {
+    "type": "message",
+    "user": "U09",
+    "text": "Acme asked again about SSO timing. Their renewal is in January and they are worried about the Okta delay. Contact: jo.ellis@acme.example, +1 415 555 0134.",
+    "ts": "1795856400.000",
+    "user_profile": {
+      "real_name": "Jo"
+    }
+  },
+  {
+    "type": "message",
+    "user": "U09",
+    "text": "Customers love the scheduled exports, three tickets closed with a link to the new docs.",
+    "ts": "1795871400.000",
+    "user_profile": {
+      "real_name": "Jo"
+    }
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "number": 209,
+    "title": "Crash when opening a cached day view",
+    "state": "OPEN",
+    "stateReason": null,
+    "labels": [
+      {
+        "name": "bug"
+      },
+      {
+        "name": "blocked"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "ren.d"
+      }
+    ],
+    "milestone": {
+      "title": "Offline mode",
+      "dueOn": "2026-12-22T08:00:00Z"
+    },
+    "updatedAt": "2026-11-19T11:00:00Z",
+    "closedAt": null,
+    "url": "https://github.com/fernway/mobile/issues/209",
+    "body": "Blocked by: Expo SDK 52 upgrade, which lands with the platform release."
+  },
+  {
+    "number": 212,
+    "title": "Queue edits made without signal and replay them",
+    "state": "OPEN",
+    "stateReason": null,
+    "labels": [
+      {
+        "name": "feature"
+      },
+      {
+        "name": "in progress"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "ren.d"
+      }
+    ],
+    "milestone": {
+      "title": "Offline mode",
+      "dueOn": "2026-12-22T08:00:00Z"
+    },
+    "updatedAt": "2026-11-21T11:00:00Z",
+    "closedAt": null,
+    "url": "https://github.com/fernway/mobile/issues/212",
+    "body": ""
+  },
+  {
+    "number": 227,
+    "title": "Sync status indicator in the app header",
+    "state": "OPEN",
+    "stateReason": null,
+    "labels": [
+      {
+        "name": "ux"
+      },
+      {
+        "name": "in progress"
+      }
+    ],
+    "assignees": [
+      {
+        "login": "ren.d"
+      }
+    ],
+    "milestone": {
+      "title": "Offline mode",
+      "dueOn": "2026-12-22T08:00:00Z"
+    },
+    "updatedAt": "2026-11-20T11:00:00Z",
+    "closedAt": null,
+    "url": "https://github.com/fernway/mobile/issues/227",
+    "body": ""
+  }
+]

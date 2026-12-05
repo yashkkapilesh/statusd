@@ -1,0 +1,27 @@
+name: Bug report
+description: Something crashed or produced a wrong diff, signal or update
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please do not paste real ticket exports or Slack messages. Anonymise, or make up the two or three rows that reproduce the problem.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The command you ran, what you expected and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal export rows to reproduce (fake data)
+      description: Last week's and this week's rows, and which tool they came from.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: statusd version and Python version
+      placeholder: statusd 0.1.0, Python 3.12, macOS
+    validations:
+      required: true

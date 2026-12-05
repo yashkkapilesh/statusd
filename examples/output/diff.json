@@ -1,0 +1,1228 @@
+{
+  "tool": "statusd",
+  "version": "0.1.0",
+  "last": {
+    "as_of": "2026-11-23",
+    "sources": [
+      "github: github-issues.json (3 items)",
+      "github: github-prs.json (6 items)",
+      "jira: jira.csv (6 items)",
+      "linear: linear.csv (16 items)"
+    ],
+    "items": 31
+  },
+  "this": {
+    "as_of": "2026-11-30",
+    "sources": [
+      "github: github-issues.json (6 items)",
+      "github: github-prs.json (6 items)",
+      "jira: jira.csv (9 items)",
+      "linear: linear.csv (17 items)",
+      "slack: 8 messages in 4 channels"
+    ],
+    "items": 38
+  },
+  "signal": "red",
+  "finding": "Enterprise SSO is red; 9 items shipped this week",
+  "context": "Across 5 workstreams in Linear, Jira, GitHub and Slack, 23 Nov to 30 Nov 2026: 9 items shipped, 5 started, 1 newly blocked, 2 slipped and 4 new risks. Overall signal: red.",
+  "counts": {
+    "shipped": 9,
+    "started": 5,
+    "blocked": 1,
+    "unblocked": 0,
+    "slipped": 2,
+    "added": 7,
+    "descoped": 1,
+    "reopened": 0,
+    "reprioritised": 0,
+    "new_risks": 4
+  },
+  "workstreams": [
+    {
+      "name": "Enterprise SSO",
+      "signal": "red",
+      "points": 10,
+      "target": "2026-12-15",
+      "forecast": "2027-01-18",
+      "open": 7,
+      "states": {
+        "todo": 5,
+        "in_progress": 1,
+        "blocked": 1,
+        "done": 2,
+        "cancelled": 0
+      },
+      "changes": {
+        "shipped": 1,
+        "started": 1,
+        "blocked": 1,
+        "slipped": 1,
+        "added": 3
+      },
+      "sources": [
+        "jira"
+      ],
+      "reasons": [
+        {
+          "points": 3,
+          "rule": "newly-blocked",
+          "text": "PLAT-204 SAML login for Okta tenants is newly blocked: Okta integration network app review (submitted 18 Nov)"
+        },
+        {
+          "points": 3,
+          "rule": "target-at-risk",
+          "text": "At this week's pace (1 item a week), 7 open items finish around 18 Jan, after the 15 Dec target"
+        },
+        {
+          "points": 1,
+          "rule": "risk-signal",
+          "text": "#cs-escalations, 28 Nov: “Acme asked again about SSO timing. Their renewal is in January and they are worried about…”"
+        },
+        {
+          "points": 1,
+          "rule": "risk-signal",
+          "text": "#proj-sso, 27 Nov: “Heads up: the Okta app review is taking longer than expected. The Acme pilot is at risk f…”"
+        },
+        {
+          "points": 1,
+          "rule": "scope-growth",
+          "text": "3 new items against 5 open last week"
+        },
+        {
+          "points": 1,
+          "rule": "slipped",
+          "text": "PLAT-204 SAML login for Okta tenants: due 2 Dec → 16 Dec (+14 days)"
+        }
+      ]
+    },
+    {
+      "name": "Mobile offline mode",
+      "signal": "amber",
+      "points": 4,
+      "target": "2026-12-22",
+      "forecast": "2026-12-21",
+      "open": 6,
+      "states": {
+        "todo": 3,
+        "in_progress": 2,
+        "blocked": 1,
+        "done": 2,
+        "cancelled": 0
+      },
+      "changes": {
+        "shipped": 2,
+        "added": 3
+      },
+      "sources": [
+        "github"
+      ],
+      "reasons": [
+        {
+          "points": 1,
+          "rule": "risk-signal",
+          "text": "#eng-mobile, 27 Nov: “mobile#230 battery drain on Android 15 got escalated by two enterprise customers, looking…”"
+        },
+        {
+          "points": 1,
+          "rule": "scope-growth",
+          "text": "3 new items against 5 open last week"
+        },
+        {
+          "points": 1,
+          "rule": "stalled",
+          "text": "mobile#219 feat: local SQLite cache for calendar views has had no update since 18 Nov"
+        },
+        {
+          "points": 1,
+          "rule": "still-blocked",
+          "text": "mobile#209 Crash when opening a cached day view is still blocked: Expo SDK 52 upgrade, which lands with the platform release"
+        }
+      ]
+    },
+    {
+      "name": "Usage-based billing",
+      "signal": "amber",
+      "points": 3,
+      "target": "2027-01-15",
+      "forecast": "2026-12-28",
+      "open": 4,
+      "states": {
+        "todo": 2,
+        "in_progress": 2,
+        "blocked": 0,
+        "done": 1,
+        "cancelled": 0
+      },
+      "changes": {
+        "shipped": 1,
+        "started": 1,
+        "slipped": 1
+      },
+      "sources": [
+        "linear"
+      ],
+      "reasons": [
+        {
+          "points": 1,
+          "rule": "overdue",
+          "text": "BILL-93 Invoice preview with usage line items was due 27 Nov and is still open"
+        },
+        {
+          "points": 1,
+          "rule": "risk-signal",
+          "text": "#billing-v2, 26 Nov: “Finance raised a concern: the Stripe migration needs legal review of the new terms before…”"
+        },
+        {
+          "points": 1,
+          "rule": "slipped",
+          "text": "BILL-91 Migrate plans to Stripe metered prices: due 4 Dec → 18 Dec (+14 days)"
+        }
+      ]
+    },
+    {
+      "name": "Bulk export",
+      "signal": "green",
+      "points": 0,
+      "target": "2026-12-11",
+      "forecast": "2026-12-06",
+      "open": 3,
+      "states": {
+        "todo": 1,
+        "in_progress": 2,
+        "blocked": 0,
+        "done": 4,
+        "cancelled": 0
+      },
+      "changes": {
+        "shipped": 4,
+        "started": 1
+      },
+      "sources": [
+        "linear"
+      ],
+      "reasons": []
+    },
+    {
+      "name": "Onboarding checklist",
+      "signal": "green",
+      "points": 0,
+      "target": "",
+      "forecast": "",
+      "open": 3,
+      "states": {
+        "todo": 0,
+        "in_progress": 3,
+        "blocked": 0,
+        "done": 1,
+        "cancelled": 1
+      },
+      "changes": {
+        "shipped": 1,
+        "started": 2,
+        "added": 1,
+        "descoped": 1
+      },
+      "sources": [
+        "linear"
+      ],
+      "reasons": []
+    }
+  ],
+  "changes": [
+    {
+      "kind": "shipped",
+      "detail": "In Progress → Done",
+      "item": {
+        "source": "linear",
+        "key": "ENG-149",
+        "title": "Large exports time out above 50k rows",
+        "status": "Done",
+        "state": "done",
+        "kind": "issue",
+        "workstream": "Bulk export",
+        "priority": "urgent",
+        "assignee": "sam.o",
+        "labels": [
+          "Bug"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-25",
+        "url": "",
+        "estimate": 3.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:ENG-149"
+      },
+      "before": {
+        "status": "In Progress",
+        "state": "in_progress",
+        "due": "",
+        "priority": "urgent"
+      }
+    },
+    {
+      "kind": "shipped",
+      "detail": "In Review → Done",
+      "item": {
+        "source": "linear",
+        "key": "ENG-142",
+        "title": "Scheduled CSV exports",
+        "status": "Done",
+        "state": "done",
+        "kind": "issue",
+        "workstream": "Bulk export",
+        "priority": "high",
+        "assignee": "maya.r",
+        "labels": [
+          "Feature"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-26",
+        "url": "",
+        "estimate": 5.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:ENG-142"
+      },
+      "before": {
+        "status": "In Review",
+        "state": "in_progress",
+        "due": "",
+        "priority": "high"
+      }
+    },
+    {
+      "kind": "shipped",
+      "detail": "In Progress → Done",
+      "item": {
+        "source": "linear",
+        "key": "ENG-145",
+        "title": "Export audit log for admins",
+        "status": "Done",
+        "state": "done",
+        "kind": "issue",
+        "workstream": "Bulk export",
+        "priority": "medium",
+        "assignee": "li.chen",
+        "labels": [
+          "Feature",
+          "Enterprise"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-27",
+        "url": "",
+        "estimate": 3.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:ENG-145"
+      },
+      "before": {
+        "status": "In Progress",
+        "state": "in_progress",
+        "due": "",
+        "priority": "medium"
+      }
+    },
+    {
+      "kind": "shipped",
+      "detail": "In Progress → Done",
+      "item": {
+        "source": "linear",
+        "key": "ENG-150",
+        "title": "Move export jobs to the new job queue",
+        "status": "Done",
+        "state": "done",
+        "kind": "issue",
+        "workstream": "Bulk export",
+        "priority": "low",
+        "assignee": "sam.o",
+        "labels": [
+          "Tech debt"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-24",
+        "url": "",
+        "estimate": 3.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": false,
+        "uid": "linear:ENG-150"
+      },
+      "before": {
+        "status": "In Progress",
+        "state": "in_progress",
+        "due": "",
+        "priority": "low"
+      }
+    },
+    {
+      "kind": "shipped",
+      "detail": "In Progress → Done",
+      "item": {
+        "source": "jira",
+        "key": "PLAT-201",
+        "title": "SCIM user provisioning",
+        "status": "Done",
+        "state": "done",
+        "kind": "issue",
+        "workstream": "Enterprise SSO",
+        "priority": "high",
+        "assignee": "tomas.v",
+        "labels": [
+          "enterprise"
+        ],
+        "issue_type": "Story",
+        "due": "2026-11-27",
+        "updated": "2026-11-26",
+        "url": "",
+        "estimate": 8.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "jira:PLAT-201"
+      },
+      "before": {
+        "status": "In Progress",
+        "state": "in_progress",
+        "due": "2026-11-27",
+        "priority": "high"
+      }
+    },
+    {
+      "kind": "shipped",
+      "detail": "In review → Merged",
+      "item": {
+        "source": "github",
+        "key": "mobile#224",
+        "title": "Resolve conflicts when two devices edit one booking",
+        "status": "Merged",
+        "state": "done",
+        "kind": "pr",
+        "workstream": "Mobile offline mode",
+        "priority": "none",
+        "assignee": "ren.d",
+        "labels": [
+          "feature"
+        ],
+        "issue_type": "Pull request",
+        "due": "2026-12-22",
+        "updated": "2026-11-25",
+        "url": "https://github.com/fernway/mobile/pull/224",
+        "estimate": null,
+        "refs": [],
+        "blocker": "",
+        "merged": "2026-11-25",
+        "customer_facing": true,
+        "uid": "github:mobile#224"
+      },
+      "before": {
+        "status": "In review",
+        "state": "in_progress",
+        "due": "2026-12-22",
+        "priority": "none"
+      }
+    },
+    {
+      "kind": "shipped",
+      "detail": "Open, in progress → Closed",
+      "item": {
+        "source": "github",
+        "key": "mobile#227",
+        "title": "Sync status indicator in the app header",
+        "status": "Closed",
+        "state": "done",
+        "kind": "issue",
+        "workstream": "Mobile offline mode",
+        "priority": "none",
+        "assignee": "ren.d",
+        "labels": [
+          "ux"
+        ],
+        "issue_type": "Issue",
+        "due": "2026-12-22",
+        "updated": "2026-11-26",
+        "url": "https://github.com/fernway/mobile/issues/227",
+        "estimate": null,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "github:mobile#227"
+      },
+      "before": {
+        "status": "Open, in progress",
+        "state": "in_progress",
+        "due": "2026-12-22",
+        "priority": "none"
+      }
+    },
+    {
+      "kind": "shipped",
+      "detail": "In Review → Done",
+      "item": {
+        "source": "linear",
+        "key": "GRO-61",
+        "title": "Checklist step: connect your calendar",
+        "status": "Done",
+        "state": "done",
+        "kind": "issue",
+        "workstream": "Onboarding checklist",
+        "priority": "medium",
+        "assignee": "ivy.t",
+        "labels": [
+          "Feature"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-24",
+        "url": "",
+        "estimate": 2.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:GRO-61"
+      },
+      "before": {
+        "status": "In Review",
+        "state": "in_progress",
+        "due": "",
+        "priority": "medium"
+      }
+    },
+    {
+      "kind": "shipped",
+      "detail": "In Progress → Done",
+      "item": {
+        "source": "linear",
+        "key": "BILL-88",
+        "title": "Metering service for API calls",
+        "status": "Done",
+        "state": "done",
+        "kind": "issue",
+        "workstream": "Usage-based billing",
+        "priority": "high",
+        "assignee": "arjun.k",
+        "labels": [
+          "Infra"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-27",
+        "url": "",
+        "estimate": 8.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": false,
+        "uid": "linear:BILL-88"
+      },
+      "before": {
+        "status": "In Progress",
+        "state": "in_progress",
+        "due": "",
+        "priority": "high"
+      }
+    },
+    {
+      "kind": "started",
+      "detail": "Todo → In Progress",
+      "item": {
+        "source": "linear",
+        "key": "ENG-147",
+        "title": "Export bookings to Google Sheets",
+        "status": "In Progress",
+        "state": "in_progress",
+        "kind": "issue",
+        "workstream": "Bulk export",
+        "priority": "medium",
+        "assignee": "maya.r",
+        "labels": [
+          "Feature",
+          "Integration"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-28",
+        "url": "",
+        "estimate": 8.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:ENG-147"
+      },
+      "before": {
+        "status": "Todo",
+        "state": "todo",
+        "due": "",
+        "priority": "medium"
+      }
+    },
+    {
+      "kind": "started",
+      "detail": "To Do → In Progress",
+      "item": {
+        "source": "jira",
+        "key": "PLAT-207",
+        "title": "SAML login for Microsoft Entra ID",
+        "status": "In Progress",
+        "state": "in_progress",
+        "kind": "issue",
+        "workstream": "Enterprise SSO",
+        "priority": "high",
+        "assignee": "priya.n",
+        "labels": [
+          "enterprise"
+        ],
+        "issue_type": "Story",
+        "due": "2026-12-10",
+        "updated": "2026-11-26",
+        "url": "",
+        "estimate": 5.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "jira:PLAT-207"
+      },
+      "before": {
+        "status": "To Do",
+        "state": "todo",
+        "due": "2026-12-10",
+        "priority": "high"
+      }
+    },
+    {
+      "kind": "started",
+      "detail": "added and started this week",
+      "item": {
+        "source": "linear",
+        "key": "GRO-66",
+        "title": "Checklist reappears after it is dismissed",
+        "status": "In Progress",
+        "state": "in_progress",
+        "kind": "issue",
+        "workstream": "Onboarding checklist",
+        "priority": "high",
+        "assignee": "ben.w",
+        "labels": [
+          "Bug"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-27",
+        "url": "",
+        "estimate": 1.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:GRO-66"
+      },
+      "before": null
+    },
+    {
+      "kind": "started",
+      "detail": "Todo → In Progress",
+      "item": {
+        "source": "linear",
+        "key": "GRO-65",
+        "title": "Track checklist funnel events",
+        "status": "In Progress",
+        "state": "in_progress",
+        "kind": "issue",
+        "workstream": "Onboarding checklist",
+        "priority": "medium",
+        "assignee": "ben.w",
+        "labels": [
+          "Internal"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-26",
+        "url": "",
+        "estimate": 2.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": false,
+        "uid": "linear:GRO-65"
+      },
+      "before": {
+        "status": "Todo",
+        "state": "todo",
+        "due": "",
+        "priority": "medium"
+      }
+    },
+    {
+      "kind": "started",
+      "detail": "Todo → In Progress",
+      "item": {
+        "source": "linear",
+        "key": "BILL-90",
+        "title": "Usage dashboard for workspace admins",
+        "status": "In Progress",
+        "state": "in_progress",
+        "kind": "issue",
+        "workstream": "Usage-based billing",
+        "priority": "medium",
+        "assignee": "nora.p",
+        "labels": [
+          "Feature"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-26",
+        "url": "",
+        "estimate": 5.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:BILL-90"
+      },
+      "before": {
+        "status": "Todo",
+        "state": "todo",
+        "due": "",
+        "priority": "medium"
+      }
+    },
+    {
+      "kind": "blocked",
+      "detail": "Okta integration network app review (submitted 18 Nov)",
+      "item": {
+        "source": "jira",
+        "key": "PLAT-204",
+        "title": "SAML login for Okta tenants",
+        "status": "In Progress",
+        "state": "blocked",
+        "kind": "issue",
+        "workstream": "Enterprise SSO",
+        "priority": "high",
+        "assignee": "priya.n",
+        "labels": [
+          "enterprise",
+          "customer-request"
+        ],
+        "issue_type": "Story",
+        "due": "2026-12-16",
+        "updated": "2026-11-27",
+        "url": "",
+        "estimate": 5.0,
+        "refs": [],
+        "blocker": "Okta integration network app review (submitted 18 Nov)",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "jira:PLAT-204"
+      },
+      "before": {
+        "status": "In Progress",
+        "state": "in_progress",
+        "due": "2026-12-02",
+        "priority": "high"
+      }
+    },
+    {
+      "kind": "slipped",
+      "detail": "due 2 Dec → 16 Dec (+14 days)",
+      "item": {
+        "source": "jira",
+        "key": "PLAT-204",
+        "title": "SAML login for Okta tenants",
+        "status": "In Progress",
+        "state": "blocked",
+        "kind": "issue",
+        "workstream": "Enterprise SSO",
+        "priority": "high",
+        "assignee": "priya.n",
+        "labels": [
+          "enterprise",
+          "customer-request"
+        ],
+        "issue_type": "Story",
+        "due": "2026-12-16",
+        "updated": "2026-11-27",
+        "url": "",
+        "estimate": 5.0,
+        "refs": [],
+        "blocker": "Okta integration network app review (submitted 18 Nov)",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "jira:PLAT-204"
+      },
+      "before": {
+        "status": "In Progress",
+        "state": "in_progress",
+        "due": "2026-12-02",
+        "priority": "high"
+      }
+    },
+    {
+      "kind": "slipped",
+      "detail": "due 4 Dec → 18 Dec (+14 days)",
+      "item": {
+        "source": "linear",
+        "key": "BILL-91",
+        "title": "Migrate plans to Stripe metered prices",
+        "status": "In Progress",
+        "state": "in_progress",
+        "kind": "issue",
+        "workstream": "Usage-based billing",
+        "priority": "high",
+        "assignee": "arjun.k",
+        "labels": [
+          "Infra"
+        ],
+        "issue_type": "Issue",
+        "due": "2026-12-18",
+        "updated": "2026-11-27",
+        "url": "",
+        "estimate": 5.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": false,
+        "uid": "linear:BILL-91"
+      },
+      "before": {
+        "status": "In Progress",
+        "state": "in_progress",
+        "due": "2026-12-04",
+        "priority": "high"
+      }
+    },
+    {
+      "kind": "added",
+      "detail": "new this week",
+      "item": {
+        "source": "jira",
+        "key": "PLAT-212",
+        "title": "SSO events in the admin audit log",
+        "status": "To Do",
+        "state": "todo",
+        "kind": "issue",
+        "workstream": "Enterprise SSO",
+        "priority": "medium",
+        "assignee": "",
+        "labels": [
+          "enterprise"
+        ],
+        "issue_type": "Story",
+        "due": "",
+        "updated": "2026-11-24",
+        "url": "",
+        "estimate": 2.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "jira:PLAT-212"
+      },
+      "before": null
+    },
+    {
+      "kind": "added",
+      "detail": "new this week",
+      "item": {
+        "source": "jira",
+        "key": "PLAT-215",
+        "title": "Rotate SAML signing certificates automatically",
+        "status": "To Do",
+        "state": "todo",
+        "kind": "issue",
+        "workstream": "Enterprise SSO",
+        "priority": "medium",
+        "assignee": "",
+        "labels": [
+          "infra"
+        ],
+        "issue_type": "Task",
+        "due": "",
+        "updated": "2026-11-26",
+        "url": "",
+        "estimate": 3.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": false,
+        "uid": "jira:PLAT-215"
+      },
+      "before": null
+    },
+    {
+      "kind": "added",
+      "detail": "new this week",
+      "item": {
+        "source": "jira",
+        "key": "PLAT-213",
+        "title": "SSO setup guide for workspace admins",
+        "status": "To Do",
+        "state": "todo",
+        "kind": "issue",
+        "workstream": "Enterprise SSO",
+        "priority": "low",
+        "assignee": "",
+        "labels": [
+          "docs"
+        ],
+        "issue_type": "Task",
+        "due": "",
+        "updated": "2026-11-25",
+        "url": "",
+        "estimate": 2.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": false,
+        "uid": "jira:PLAT-213"
+      },
+      "before": null
+    },
+    {
+      "kind": "added",
+      "detail": "new this week",
+      "item": {
+        "source": "github",
+        "key": "mobile#230",
+        "title": "Background sync drains battery on Android 15",
+        "status": "Open",
+        "state": "todo",
+        "kind": "issue",
+        "workstream": "Mobile offline mode",
+        "priority": "high",
+        "assignee": "ren.d",
+        "labels": [
+          "bug",
+          "priority: high"
+        ],
+        "issue_type": "Issue",
+        "due": "2026-12-22",
+        "updated": "2026-11-27",
+        "url": "https://github.com/fernway/mobile/issues/230",
+        "estimate": null,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "github:mobile#230"
+      },
+      "before": null
+    },
+    {
+      "kind": "added",
+      "detail": "new this week",
+      "item": {
+        "source": "github",
+        "key": "mobile#231",
+        "title": "Offline access to booking attachments",
+        "status": "Open",
+        "state": "todo",
+        "kind": "issue",
+        "workstream": "Mobile offline mode",
+        "priority": "none",
+        "assignee": "",
+        "labels": [
+          "feature"
+        ],
+        "issue_type": "Issue",
+        "due": "2026-12-22",
+        "updated": "2026-11-25",
+        "url": "https://github.com/fernway/mobile/issues/231",
+        "estimate": null,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "github:mobile#231"
+      },
+      "before": null
+    },
+    {
+      "kind": "added",
+      "detail": "new this week",
+      "item": {
+        "source": "github",
+        "key": "mobile#233",
+        "title": "Offline support for recurring events",
+        "status": "Open",
+        "state": "todo",
+        "kind": "issue",
+        "workstream": "Mobile offline mode",
+        "priority": "none",
+        "assignee": "",
+        "labels": [
+          "feature"
+        ],
+        "issue_type": "Issue",
+        "due": "2026-12-22",
+        "updated": "2026-11-26",
+        "url": "https://github.com/fernway/mobile/issues/233",
+        "estimate": null,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "github:mobile#233"
+      },
+      "before": null
+    },
+    {
+      "kind": "added",
+      "detail": "new this week",
+      "item": {
+        "source": "linear",
+        "key": "GRO-66",
+        "title": "Checklist reappears after it is dismissed",
+        "status": "In Progress",
+        "state": "in_progress",
+        "kind": "issue",
+        "workstream": "Onboarding checklist",
+        "priority": "high",
+        "assignee": "ben.w",
+        "labels": [
+          "Bug"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-27",
+        "url": "",
+        "estimate": 1.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:GRO-66"
+      },
+      "before": null
+    },
+    {
+      "kind": "descoped",
+      "detail": "Todo → Canceled",
+      "item": {
+        "source": "linear",
+        "key": "GRO-64",
+        "title": "Confetti when the checklist is complete",
+        "status": "Canceled",
+        "state": "cancelled",
+        "kind": "issue",
+        "workstream": "Onboarding checklist",
+        "priority": "low",
+        "assignee": "",
+        "labels": [
+          "Feature"
+        ],
+        "issue_type": "Issue",
+        "due": "",
+        "updated": "2026-11-25",
+        "url": "",
+        "estimate": 1.0,
+        "refs": [],
+        "blocker": "",
+        "merged": "",
+        "customer_facing": true,
+        "uid": "linear:GRO-64"
+      },
+      "before": {
+        "status": "Todo",
+        "state": "todo",
+        "due": "",
+        "priority": "low"
+      }
+    }
+  ],
+  "overdue": [
+    "linear:BILL-93"
+  ],
+  "stalled": [
+    "github:mobile#219"
+  ],
+  "signals": [
+    {
+      "workstream": "Enterprise SSO",
+      "where": "#proj-sso",
+      "date": "2026-11-27",
+      "text": "Heads up: the Okta app review is taking longer than expected. The Acme pilot is at risk for the 15th, we probably won't make it with Okta.",
+      "terms": [
+        "won't make",
+        "at risk"
+      ],
+      "weight": 5
+    },
+    {
+      "workstream": "Enterprise SSO",
+      "where": "#cs-escalations",
+      "date": "2026-11-28",
+      "text": "Acme asked again about SSO timing. Their renewal is in January and they are worried about the Okta delay. Contact: [email], [phone].",
+      "terms": [
+        "worried",
+        "renewal",
+        "delay"
+      ],
+      "weight": 3
+    },
+    {
+      "workstream": "Mobile offline mode",
+      "where": "#eng-mobile",
+      "date": "2026-11-27",
+      "text": "mobile#230 battery drain on Android 15 got escalated by two enterprise customers, looking at it Monday.",
+      "terms": [
+        "escalated"
+      ],
+      "weight": 2
+    },
+    {
+      "workstream": "Usage-based billing",
+      "where": "#billing-v2",
+      "date": "2026-11-26",
+      "text": "Finance raised a concern: the Stripe migration needs legal review of the new terms before we switch existing customers. Could delay BILL-91 by two weeks.",
+      "terms": [
+        "legal review",
+        "concern",
+        "delay"
+      ],
+      "weight": 3
+    }
+  ],
+  "disagreements": [
+    {
+      "item": "linear:BILL-88",
+      "other": "github:web#492",
+      "message": "BILL-88 is “Done” in Linear, but PR web#492 is still in review."
+    },
+    {
+      "item": "linear:ENG-151",
+      "other": "github:web#490",
+      "message": "ENG-151 is still “In Review” in Linear, but PR web#490 merged on 28 Nov."
+    }
+  ],
+  "registers": {
+    "exec": [
+      "Red: 9 shipped, 5 started, 1 newly blocked and 2 slipped across 5 workstreams.",
+      "Shipped: SCIM user provisioning (Enterprise SSO) and Scheduled CSV exports (Bulk export), plus 7 more.",
+      "Risk: Enterprise SSO is red: PLAT-204 is newly blocked and the 15 Dec target is at risk (forecast 18 Jan). Ask: help unblock PLAT-204."
+    ],
+    "eng": [
+      {
+        "heading": "Enterprise SSO: red",
+        "bullets": [
+          "Shipped: PLAT-201 SCIM user provisioning",
+          "Started: PLAT-207 SAML login for Microsoft Entra ID",
+          "Newly blocked: PLAT-204 SAML login for Okta tenants: Okta integration network app review (submitted 18 Nov)",
+          "Slipped: PLAT-204 SAML login for Okta tenants, due 2 Dec → 16 Dec (+14 days)",
+          "Added: PLAT-212 SSO events in the admin audit log",
+          "Added: PLAT-215 Rotate SAML signing certificates automatically",
+          "Added: PLAT-213 SSO setup guide for workspace admins",
+          "Raised in #proj-sso, 27 Nov: “Heads up: the Okta app review is taking longer than expected. The Acme pilot is at risk for the 15th, we probably won't make it with Okta.”",
+          "Raised in #cs-escalations, 28 Nov: “Acme asked again about SSO timing. Their renewal is in January and they are worried about the Okta delay. Contact: [email], [phone].”",
+          "Forecast: about 18 Jan at this week's pace (target 15 Dec)",
+          "Flag: Red, 10 points (newly blocked +3, target at risk +3, risk signal +2, scope growth +1, slipped +1)"
+        ]
+      },
+      {
+        "heading": "Mobile offline mode: amber",
+        "bullets": [
+          "Shipped: mobile#224 Resolve conflicts when two devices edit one booking",
+          "Shipped: mobile#227 Sync status indicator in the app header",
+          "Added: mobile#230 Background sync drains battery on Android 15",
+          "Added: mobile#231 Offline access to booking attachments",
+          "Added: mobile#233 Offline support for recurring events",
+          "Still blocked: mobile#209 Crash when opening a cached day view: Expo SDK 52 upgrade, which lands with the platform release",
+          "Stalled: mobile#219 feat: local SQLite cache for calendar views, no update since 18 Nov",
+          "Raised in #eng-mobile, 27 Nov: “mobile#230 battery drain on Android 15 got escalated by two enterprise customers, looking at it Monday.”",
+          "Forecast: about 21 Dec at this week's pace (target 22 Dec)",
+          "Flag: Amber, 4 points (risk signal +1, scope growth +1, stalled +1, still blocked +1)"
+        ]
+      },
+      {
+        "heading": "Usage-based billing: amber",
+        "bullets": [
+          "Shipped: BILL-88 Metering service for API calls",
+          "Started: BILL-90 Usage dashboard for workspace admins",
+          "Slipped: BILL-91 Migrate plans to Stripe metered prices, due 4 Dec → 18 Dec (+14 days)",
+          "Overdue: BILL-93 Invoice preview with usage line items, was due 27 Nov",
+          "Tools disagree: BILL-88 is “Done” in Linear, but PR web#492 is still in review.",
+          "Raised in #billing-v2, 26 Nov: “Finance raised a concern: the Stripe migration needs legal review of the new terms before we switch existing customers. Could delay BILL-91 by two weeks.”",
+          "Forecast: about 28 Dec at this week's pace (target 15 Jan)",
+          "Flag: Amber, 3 points (overdue +1, risk signal +1, slipped +1)"
+        ]
+      },
+      {
+        "heading": "Bulk export: green",
+        "bullets": [
+          "Shipped: ENG-149 Large exports time out above 50k rows",
+          "Shipped: ENG-142 Scheduled CSV exports (PR web#481)",
+          "Shipped: ENG-145 Export audit log for admins (PR web#486)",
+          "Shipped: ENG-150 Move export jobs to the new job queue",
+          "Started: ENG-147 Export bookings to Google Sheets",
+          "Tools disagree: ENG-151 is still “In Review” in Linear, but PR web#490 merged on 28 Nov.",
+          "Forecast: about 6 Dec at this week's pace (target 11 Dec)"
+        ]
+      },
+      {
+        "heading": "Onboarding checklist: green",
+        "bullets": [
+          "Shipped: GRO-61 Checklist step: connect your calendar",
+          "Started: GRO-66 Checklist reappears after it is dismissed",
+          "Started: GRO-65 Track checklist funnel events",
+          "Descoped: GRO-64 Confetti when the checklist is complete (Todo → Canceled)"
+        ]
+      }
+    ],
+    "cs": [
+      {
+        "heading": "Now available",
+        "bullets": [
+          "SCIM user provisioning (Enterprise SSO)",
+          "Scheduled CSV exports (Bulk export)",
+          "Export audit log for admins (Bulk export)",
+          "Checklist step: connect your calendar (Onboarding checklist)",
+          "Resolve conflicts when two devices edit one booking (Mobile offline mode)",
+          "Sync status indicator in the app header (Mobile offline mode)",
+          "Fix for “Large exports time out above 50k rows” (Bulk export)"
+        ]
+      },
+      {
+        "heading": "Later than planned",
+        "bullets": [
+          "SAML login for Okta tenants: now expected 16 Dec (was 2 Dec)",
+          "Enterprise SSO: the 15 Dec date is at risk; hold off on committing dates to customers until next week's update",
+          "Confetti when the checklist is complete: taken out of the current plan"
+        ]
+      },
+      {
+        "heading": "Being worked on",
+        "bullets": [
+          "SAML login for Microsoft Entra ID (in progress)",
+          "Usage dashboard for workspace admins (in progress)",
+          "Export bookings to Google Sheets (in progress)",
+          "Fix for “Checklist reappears after it is dismissed” (in progress)",
+          "SAML login for Okta tenants (delayed by a dependency)"
+        ]
+      },
+      {
+        "heading": "Not listed",
+        "bullets": [
+          "4 internal changes (infrastructure, refactors, tooling) with no customer impact."
+        ]
+      }
+    ],
+    "polished_by": ""
+  },
+  "badge": "https://img.shields.io/badge/status-red%20%C2%B7%209%20shipped-red",
+  "notes": []
+}
