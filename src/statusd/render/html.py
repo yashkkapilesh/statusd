@@ -30,6 +30,7 @@ from statusd.models import (
 )
 from statusd.panel import SECTION_LABEL, SECTIONS, Track, tracks
 from statusd.rag import RULES
+from .presentation import enhance_report
 
 CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:"
 MAX_SEGMENTS = 40  # above this a track draws one section per state instead of one per item
@@ -382,6 +383,7 @@ def _rubric(diff: Diff, red_at: int, amber_at: int) -> str:
 <p class="note small">Red at {red_at} points or more, amber at {amber_at} to {red_at - 1}, green below {amber_at}. The overall signal is the worst workstream. Same exports in, same signal out.</p>"""
 
 
+@enhance_report
 def render_html(diff: Diff, red_at: int = 5, amber_at: int = 2) -> str:
     head, tail = story.finding_parts(diff)
     title = story.finding(diff)
